@@ -1,0 +1,1058 @@
+
+/* ==============================
+   PET SHELTER - MAIN STYLES
+================================ */
+
+:root {
+  --primary: #426b50;
+  --primary-dark: #2f503b;
+  --cream: #faf9f5;
+  --white: #ffffff;
+  --heading: #26392c;
+  --text: #68736a;
+  --border: #e8e9e2;
+  --accent: #e7a66b;
+}
+
+/* General layout */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+main {
+  width: 100%;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+/* ==============================
+   NAVBAR
+================================ */
+
+.navbar {
+  width: 100%;
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar-container {
+  width: 100%;
+  max-width: 1200px;
+  min-height: 78px;
+  margin: 0 auto;
+  padding: 0 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--heading);
+  font-size: 22px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.logo-icon {
+  font-size: 25px;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 35px;
+}
+
+.navbar-links a {
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.navbar-links a:hover {
+  color: var(--primary);
+}
+
+.navbar-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 43px;
+  padding: 0 22px;
+  border-radius: 8px;
+  background: var(--primary);
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.navbar-button:hover {
+  background: var(--primary-dark);
+}
+
+/* ==============================
+   HERO SECTION
+================================ */
+
+.hero-section {
+  width: 100%;
+  max-width: 1200px;
+  min-height: 470px;
+  margin: 0 auto;
+  padding: 55px 30px;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 17px;
+}
+
+.hero-tag {
+  margin: 0;
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.hero-content h1 {
+  margin: 0;
+  color: var(--heading);
+  font-size: clamp(36px, 4vw, 52px);
+  font-weight: 700;
+  line-height: 1.16;
+}
+
+.hero-description {
+  max-width: 470px;
+  margin: 0;
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  margin-top: 5px;
+  padding: 0 25px;
+  border-radius: 8px;
+  background: var(--primary);
+  color: var(--white);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.hero-button:hover {
+  background: var(--primary-dark);
+}
+
+.hero-image {
+  width: 100%;
+  height: 360px;
+  overflow: hidden;
+  border-radius: 22px;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* ==============================
+   STATISTICS SECTION
+================================ */
+
+.stats-section {
+  width: 100%;
+  padding: 45px 30px 50px;
+  background: #f1f3ed;
+}
+
+.stats-heading {
+  max-width: 1200px;
+  margin: 0 auto 28px;
+  text-align: center;
+}
+
+.stats-heading > p {
+  margin: 0 0 9px;
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+.stats-heading h2 {
+  margin: 0;
+  color: var(--heading);
+  font-size: 31px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.stats-heading span {
+  display: block;
+  margin-top: 9px;
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.stats-container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 22px;
+}
+
+.stat-card {
+  min-width: 0;
+  min-height: 115px;
+  padding: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 17px;
+
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  box-shadow: 0 4px 14px rgba(38, 57, 44, 0.04);
+}
+
+.stat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #edf3ed;
+  font-size: 25px;
+}
+
+.stat-card h3 {
+  margin: 0 0 4px;
+  color: var(--primary-dark);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 27px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.stat-card p {
+  margin: 0;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* ==============================
+   PET LISTING SECTION
+================================ */
+
+.pets-section {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 65px 30px 75px;
+}
+
+.pets-heading {
+  width: 100%;
+  margin-bottom: 27px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.pets-heading > div {
+  min-width: 0;
+}
+
+.section-tag {
+  margin: 0 0 9px;
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.pets-heading h2 {
+  margin: 0;
+  color: var(--heading);
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.pets-heading > div > p:last-child {
+  margin: 10px 0 0;
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.add-pet-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  min-width: 150px;
+  min-height: 46px;
+  padding: 0 18px;
+
+  border: none;
+  border-radius: 8px;
+  background: var(--primary);
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.add-pet-button:hover {
+  background: var(--primary-dark);
+}
+
+/* ==============================
+   FILTER BUTTONS
+================================ */
+
+.filter-bar {
+  width: 100%;
+  margin-bottom: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.filter-button {
+  min-height: 39px;
+  padding: 0 18px;
+
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  background: var(--white);
+  color: var(--text);
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.filter-button:hover,
+.filter-button.active {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: var(--white);
+}
+
+/* ==============================
+   PET CARDS GRID
+================================ */
+
+.pets-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 20px;
+}
+
+.pet-card {
+  width: 100%;
+  min-width: 0;
+  min-height: 365px;
+  height: 100%;
+  padding: 17px;
+
+  display: flex;
+  flex-direction: column;
+
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 5px 18px rgba(38, 57, 44, 0.05);
+
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pet-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 9px 24px rgba(38, 57, 44, 0.09);
+}
+
+.pet-card-top {
+  width: 100%;
+  min-height: 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.pet-status,
+.pet-species {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 25px;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.pet-status.available {
+  background: #e9f3e9;
+  color: #347447;
+}
+
+.pet-status.adopted {
+  background: #f8ece7;
+  color: #a45b42;
+}
+
+.pet-species {
+  background: #f2f2ed;
+  color: var(--text);
+}
+
+.pet-card-icon {
+  width: 100%;
+  height: 145px;
+  margin: 13px 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  border-radius: 10px;
+  background: #f3f4ef;
+  font-size: 65px;
+}
+
+.pet-card-content {
+  width: 100%;
+  min-width: 0;
+  flex: 1;
+}
+
+.pet-card-content h3 {
+  margin: 0 0 7px;
+  color: var(--heading);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.pet-age {
+  margin: 0 0 7px;
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.pet-date {
+  margin: 0 0 9px;
+  color: var(--text);
+  font-size: 12px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.pet-notes {
+  margin: 0;
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.pet-card-actions {
+  width: 100%;
+  margin-top: 18px;
+
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.pet-card-actions button {
+  min-width: 0;
+  min-height: 35px;
+  flex: 1 1 0;
+  padding: 0 5px;
+
+  border: none;
+  border-radius: 6px;
+
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.edit-button {
+  background: #edf2ed;
+  color: var(--primary-dark);
+}
+
+.edit-button:hover {
+  background: #dfe9df;
+}
+
+.delete-button {
+  background: #f8eaea;
+  color: #a34d4d;
+}
+
+.delete-button:hover {
+  background: #f1dada;
+}
+
+.adopt-button {
+  background: var(--primary);
+  color: var(--white);
+}
+
+.adopt-button:hover {
+  background: var(--primary-dark);
+}
+
+/* ==============================
+   PET FORM
+================================ */
+
+.pet-form {
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto 30px;
+  padding: 28px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(38, 57, 44, 0.06);
+}
+
+.form-heading {
+  margin-bottom: 10px;
+}
+
+.form-heading h2 {
+  margin: 0 0 7px;
+  color: var(--heading);
+  font-size: 25px;
+}
+
+.form-heading p {
+  margin: 0;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.pet-form label {
+  margin-top: 5px;
+  color: var(--heading);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.pet-form input,
+.pet-form select,
+.pet-form textarea {
+  width: 100%;
+  min-height: 43px;
+  padding: 10px 12px;
+
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  outline: none;
+
+  background: #fff;
+  color: var(--heading);
+  font-size: 14px;
+}
+
+.pet-form textarea {
+  min-height: 85px;
+  resize: vertical;
+}
+
+.pet-form input:focus,
+.pet-form select:focus,
+.pet-form textarea:focus {
+  border-color: var(--primary);
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.form-actions button {
+  min-height: 42px;
+  padding: 0 20px;
+  border: none;
+  border-radius: 7px;
+  background: var(--primary);
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form-actions button:hover {
+  background: var(--primary-dark);
+}
+
+.form-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.form-actions .cancel-button {
+  background: #eeeeea;
+  color: var(--heading);
+}
+
+.form-actions .cancel-button:hover {
+  background: #e2e2dc;
+}
+
+/* ==============================
+   MESSAGES
+================================ */
+
+.error-message,
+.loading-message,
+.empty-message {
+  width: 100%;
+  margin: 20px 0;
+  padding: 22px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.error-message {
+  border: 1px solid #edcaca;
+  background: #fff1f1;
+  color: #a33d3d;
+}
+
+.loading-message {
+  color: var(--primary);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.empty-message {
+  border: 1px solid var(--border);
+  background: var(--white);
+}
+
+.empty-message span {
+  font-size: 35px;
+}
+
+.empty-message h3 {
+  margin: 10px 0 6px;
+  font-size: 22px;
+}
+
+.empty-message p {
+  margin: 0;
+  color: var(--text);
+  font-size: 14px;
+}
+
+/* ==============================
+   FOOTER
+================================ */
+
+.footer {
+  width: 100%;
+  margin-top: auto;
+  padding: 42px 30px 18px;
+  background: #26392c;
+  color: #ffffff;
+}
+
+.footer-content {
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.footer-content h2 {
+  margin: 0 0 9px;
+  color: #ffffff;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.footer-content p {
+  max-width: 390px;
+  margin: 0;
+  color: #d0d8d0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.footer-links a {
+  color: #e5eae5;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.footer-links a:hover {
+  color: var(--accent);
+}
+
+.footer-bottom {
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding-top: 17px;
+  border-top: 1px solid rgba(255, 255, 255, 0.17);
+  text-align: center;
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: #c4cec4;
+  font-size: 12px;
+}
+
+/* ==============================
+   TABLET RESPONSIVENESS
+================================ */
+
+@media (max-width: 1000px) {
+  .hero-section {
+    gap: 30px;
+  }
+
+  .hero-content h1 {
+    font-size: 42px;
+  }
+
+  .pets-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pet-card {
+    min-height: 350px;
+  }
+
+  .stats-container {
+    gap: 13px;
+  }
+
+  .stat-card {
+    padding: 15px;
+    gap: 10px;
+  }
+}
+
+/* ==============================
+   MOBILE RESPONSIVENESS
+================================ */
+
+@media (max-width: 700px) {
+  .navbar-container {
+    min-height: auto;
+    padding: 17px 20px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 15px;
+  }
+
+  .navbar-logo {
+    font-size: 20px;
+  }
+
+  .navbar-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 25px;
+  }
+
+  .navbar-button {
+    min-height: 39px;
+    padding: 0 15px;
+    font-size: 12px;
+  }
+
+  .hero-section {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    padding: 42px 22px;
+    gap: 28px;
+  }
+
+  .hero-content {
+    gap: 14px;
+  }
+
+  .hero-content h1 {
+    font-size: 39px;
+  }
+
+  .hero-description {
+    font-size: 15px;
+  }
+
+  .hero-image {
+    height: 290px;
+  }
+
+  .stats-section {
+    padding: 38px 20px;
+  }
+
+  .stats-heading h2 {
+    font-size: 27px;
+  }
+
+  .stats-container {
+    grid-template-columns: 1fr;
+    max-width: 430px;
+    gap: 12px;
+  }
+
+  .stat-card {
+    min-height: 90px;
+    justify-content: flex-start;
+    padding: 15px 20px;
+  }
+
+  .pets-section {
+    padding: 45px 20px 55px;
+  }
+
+  .pets-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .pets-heading h2 {
+    font-size: 29px;
+  }
+
+  .add-pet-button {
+    width: 100%;
+  }
+
+  .filter-bar {
+    justify-content: flex-start;
+    gap: 8px;
+  }
+
+  .filter-button {
+    padding: 0 14px;
+  }
+
+  .footer {
+    padding: 35px 20px 18px;
+  }
+
+  .footer-content {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 23px;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar-links {
+    gap: 17px;
+  }
+
+  .navbar-links a {
+    font-size: 13px;
+  }
+
+  .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .hero-image {
+    height: 235px;
+  }
+
+  .pets-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .pet-card {
+    min-height: 350px;
+  }
+
+  .pet-card-icon {
+    height: 150px;
+  }
+
+  .pet-card-actions button {
+    min-height: 38px;
+    font-size: 12px;
+  }
+
+  .pet-form {
+    padding: 20px;
+  }
+}
+
+/* ===== UPDATED PET SHELTER COLORS ===== */
+
+body {
+  background: #fbfaf6;
+}
+
+.hero-section {
+  background: #fbfaf6;
+}
+
+.stats-section {
+  background: #f7f5ed;
+}
+
+.stats-container .stat-card {
+  background: #ffffff;
+  border: 1px solid #eee9dc;
+  box-shadow: 0 5px 18px rgba(47, 80, 59, 0.05);
+}
+
+.pet-card {
+  background: #ffffff;
+  border: 1px solid #eee9dc;
+  box-shadow: 0 5px 18px rgba(47, 80, 59, 0.06);
+}
+
+.pet-card-icon {
+  background: #f7f5ed;
+}
+
+.pets-section {
+  background: #fbfaf6;
+}
+
+.footer {
+  background: #294b36;
+}
+
+.stats-heading h2,
+.pets-heading h2 {
+  color: #294b36;
+}
+
+/* Full-page layout */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+main {
+  width: 100%;
+  flex: 1;
+}
+
+.hero-section,
+.stats-section,
+.pets-section,
+.footer {
+  border-radius: 0;
+}
+.pet-form input[type="date"] {
+  width: 100%;
+  min-height: 45px;
+  padding: 10px 14px;
+  border: 1px solid #ddd8cc;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #294b36;
+  font-size: 14px;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.pet-form input[type="date"]::-webkit-calendar-picker-indicator {
+  opacity: 1;
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+  padding: 3px;
+}
